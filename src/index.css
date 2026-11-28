@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #070b14;
+    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  }
+}
+
+.font-calligraphy {
+  font-family: "Ma Shan Zheng", "Noto Serif TC", "DFKai-SB", "KaiTi", serif;
+}
+
+.font-serif-tc {
+  font-family: "Noto Serif TC", "Songti TC", serif;
+}
+
+canvas {
+  display: block;
+}
